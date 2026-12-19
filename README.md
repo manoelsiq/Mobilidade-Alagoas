@@ -42,7 +42,3 @@ Entrevistas sociolinguísticas das amostras Deslocamentos (2019 e 2020), do banc
 ## Saídas geradas
 
 `graficos_combinados.png` (Figura 1), `painel_modelos_3x4.png` (Figura 2), `dados1.xlsx`, `dados1_NA.xlsx` e `resultados_revisao.xlsx` (coeficientes e análises complementares).
-
-## Contato e licença
-
-(a preencher pelo autor)
